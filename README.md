@@ -13,12 +13,12 @@ Co-Team Lead : Rahul<br>
 # QA Team
 QA - Parth/Shailesh<br>
 
-# Project Task Allocation
+# Project GifterGateway Task Allocation
 
 | Team Member | Assigned Pages / Responsibilities | Email Template | No of Page |
 |---|---|---|---|
 | Vijay | Header, Footer, Terms, Privacy, Error,cookies ,All modal & Popup |  | 4 |
-| Rahul | HomePage, All modal & Popup |  | 1 |
+| Rahul | HomePage,fix home Motion and interaction,All modal & Popup |  | 1 |
 | Dhiraj | GiftCard Individual, Sell GiftCard, Our Story,All modal & Popup | | 3 |
 | Tirthak | Store, FAQ, All modal & Popup |  | 2 |
 | Saakshi C | Cart, Checkout, Checkout Success/Failed, All modal & Popup. |  |  4 |
