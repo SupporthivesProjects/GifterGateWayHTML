@@ -1,11 +1,11 @@
 # GifterGateWayHTML
 
 TimeLine full day<br>
-Start Date : 16/12/2026<br>
-End Date : 17/12/2026 (EOD)<br>
+Start Date : 21/12/2026<br>
+End Date : 23/12/2026 (EOD)<br>
 
 # Developer Team
-Developer Team:Vijay,Rahul,Dhiraj,Saakshi-C,Saakshi-K,Tirthak,Diksha<br>
+Developer Team:Vijay,Rahul,Dhiraj,Saakshi-C,Saakshi-K,Diksha<br>
 Project Report : Jeet <br>
 Team Lead : Vijay <br>
 Co-Team Lead : Rahul<br>
@@ -17,13 +17,13 @@ QA - Parth/Shailesh<br>
 
 | Team Member | Assigned Pages / Responsibilities | Email Template | No of Page |
 |---|---|---|---|
-| Vijay | Header, Footer, Cookie Policy, Error, All modal & cookies  Popup |  | 3 |
-| Rahul | HomePage, All modal & Popup |  | 1 |
-| Dhiraj | Buy GiftCard, GiftCard Individual, Sell GiftCard, All modal & Popup | | 3 |
-| Tirthak | About, Contact, FAQ, All modal & Popup |  | 3 |
-| Saakshi C | Dashboard, All modal & Popup. | Email Template |  3 |
-| Sakshi K | Cart, Checkout, Checkout Success/Failed, All modal & Popup |  | 3 |
-| Diksha | Login, Register, Reset, Forgot, All modal & Popup |  | 4 |
+| Vijay | Header, Footer, Terms, Privacy, Error,cookies ,All modal & Popup |  | 3 |
+| Rahul | HomePage, FAQ, All modal & Popup |  | 1 |
+| Dhiraj | Store, GiftCard Individual, Sell GiftCard, Our Story, All modal & Popup | | 3 |
+| Tirthak |  |  | 0 |
+| Saakshi C | Cart, Checkout, Checkout Success/Failed, All modal & Popup. |  |  3 |
+| Sakshi K | Dashboard, Contact, , All modal & Popup |  | 3 |
+| Diksha | Login, Register, Reset, Forgot, All modal & Popup. | Email Template  | 4 |
 
 
 ## GifterGateWayHTML Common Project Responsibilities
@@ -39,7 +39,7 @@ QA - Parth/Shailesh<br>
 
 # Email Template
 
-Saakshi C: Invoice / Email Templates.
+Diksha: Invoice / Email Templates.
 
 # Figma
 figma copy-version:- https://www.figma.com/design/2ZxFN4ezWLk8MAQ0LgB3ZL/AD607---RD-GiftCards---GifterGateWay.Com--Copy-?t=TbWYDOuScXlEzIM5-0

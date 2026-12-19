@@ -22,10 +22,10 @@
 @import url("../../uiframe/css/slick-theme.css");
 
 /* --------- pages CSS --------- */
+@import url("../site-assest/css/home.css");
 @import url("../site-assest/css/site.css");
 @import url("../site-assest/css/fonts.css");
 @import url("../site-assest/css/pages.css");
-@import url("../site-assest/css/home.css");
 
 /* --------- Developer CSS --------- */
 

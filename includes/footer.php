@@ -207,7 +207,7 @@
         <script src="assets/site-assest/js/site.js"></script> 
         <!-- <script src="assets/site-assest/js/store.js"></script>    -->
         <!-- <script src="assets/site-assest/js/faq.js"></script>    -->
-        <!-- <script src="assets/site-assest/js/our-story.js"></script>    -->
+        <script src="assets/site-assest/js/our-story.js"></script>   
         <!-- <script src="assets/site-assest/js/gift-cart.js"></script>    -->
 
 
