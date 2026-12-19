@@ -1,11 +1,11 @@
-# GifterGateWayHTML
+# BlueBargainBox
 
 TimeLine full day<br>
-Start Date : 21/12/2026<br>
-End Date : 23/12/2026 (EOD)<br>
+Start Date : 16/12/2026<br>
+End Date : 17/12/2026 (EOD)<br>
 
 # Developer Team
-Developer Team:Vijay,Rahul,Dhiraj,Saakshi-C,Saakshi-K,Diksha<br>
+Developer Team:Vijay,Rahul,Dhiraj,Saakshi-C,Saakshi-K,Tirthak,Diksha<br>
 Project Report : Jeet <br>
 Team Lead : Vijay <br>
 Co-Team Lead : Rahul<br>
@@ -17,16 +17,16 @@ QA - Parth/Shailesh<br>
 
 | Team Member | Assigned Pages / Responsibilities | Email Template | No of Page |
 |---|---|---|---|
-| Vijay | Header, Footer, Terms, Privacy, Error,cookies ,All modal & Popup |  | 3 |
-| Rahul | HomePage, FAQ, All modal & Popup |  | 1 |
-| Dhiraj | Store, GiftCard Individual, Sell GiftCard, Our Story, All modal & Popup | | 3 |
-| Tirthak |  |  | 0 |
-| Saakshi C | Cart, Checkout, Checkout Success/Failed, All modal & Popup. |  |  3 |
-| Sakshi K | Dashboard, Contact, , All modal & Popup |  | 3 |
+| Vijay | Header, Footer, Terms, Privacy, Error,cookies ,All modal & Popup |  | 4 |
+| Rahul | HomePage, All modal & Popup |  | 1 |
+| Dhiraj | GiftCard Individual, Sell GiftCard, Our Story,All modal & Popup | | 3 |
+| Tirthak | Store, FAQ, All modal & Popup |  | 2 |
+| Saakshi C | Cart, Checkout, Checkout Success/Failed, All modal & Popup. |  |  4 |
+| Sakshi K | Dashboard, Contact,  All modal & Popup |  | 2 |
 | Diksha | Login, Register, Reset, Forgot, All modal & Popup. | Email Template  | 4 |
 
 
-## GifterGateWayHTML Common Project Responsibilities
+## Common Project Responsibilities
 
 - Link Optimization – Ensure all internal and external links work correctly.
 - Responsive Design – Ensure all pages are fully responsive across desktop, tablet, and mobile devices.
@@ -39,16 +39,15 @@ QA - Parth/Shailesh<br>
 
 # Email Template
 
-Diksha: Invoice / Email Templates.
+Saakshi C: Invoice / Email Templates.
 
 # Figma
-figma copy-version:- https://www.figma.com/design/2ZxFN4ezWLk8MAQ0LgB3ZL/AD607---RD-GiftCards---GifterGateWay.Com--Copy-?t=TbWYDOuScXlEzIM5-0
+figma copy-version:- https://www.figma.com/design/DZ9WaeGgyCW0pa24Kml5Rd/AD606---RD-GiftCards---BlueBargainBox.Co--Copy-?node-id=3357-851&p=f&t=Ew2I98T30wiYKbZH-0
 
-live figma :- https://www.figma.com/design/JYjNhFioC90IkTDDXuuL4E/AD607---RD-GiftCards---GifterGateWay.Com?node-id=12565-12048&t=hQ26LyhYsAQFp0fG-0<br>
+live figma :- https://www.figma.com/design/TjhjAvs6GtwKGfVmv1g2et/AD606---RD-GiftCards---BlueBargainBox.Co?node-id=12567-9780&m=dev<br>
 
-prototype figma:- https://ad607-giftergateway-site.netlify.app/ <br>
+prototype figma:- https://ad606-bluebargainbox-site.netlify.app/
 
-prototype figma file :- https://onedrive.live.com/?id=%2Fpersonal%2Ff93bfda201672145%2FDocuments%2FAutoma%2F04%20Projects%20Live%2FAD607%20%2D%20RD%20GiftCards%20%2D%20GifterGateWay%2ECom%2FAD607%20%2D%20HTML%2FAD607%20%2D%20HTML%20site&listurl=%2Fpersonal%2Ff93bfda201672145%2FDocuments&ithint=folder&e=fYN8Tf&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvYy9mOTNiZmRhMjAxNjcyMTQ1L0lnQVBfTndXWGdfQVRyeWpkcEpnUG1hOUFYN0c5aHFCUmhiVFN5Wk5tZGJlM2w0P2U9ZllOOFRm&ga=1
 
 ## Console
 
