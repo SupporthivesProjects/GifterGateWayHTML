@@ -21,6 +21,11 @@
 @import url("../../uiframe/css/slick.css");
 @import url("../../uiframe/css/slick-theme.css");
 
+/* --------- pages CSS --------- */
+@import url("../site-assest/css/site.css");
+@import url("../site-assest/css/fonts.css");
+@import url("../site-assest/css/pages.css");
+@import url("../site-assest/css/home.css");
 
 /* --------- Developer CSS --------- */
 
@@ -35,8 +40,8 @@
 @import url("./dev-alpha-responsive.css");
 
 
-/* --------- pages CSS --------- */
-@import url("../site-assest/site.css");
+
+
 
  
 @font-face{font-family:"Inter Tight";
