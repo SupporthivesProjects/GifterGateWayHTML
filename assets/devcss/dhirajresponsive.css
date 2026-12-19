@@ -1,0 +1,68 @@
+@media only screen and (max-device-width: 600px) {
+
+.sell-hero .btn.white, .sell-hero .btn.gd{
+    max-width: 100%;
+}
+
+.sell-form .form {
+        padding: 32px 24px;
+        max-width: 327px;
+    }
+
+        .new_low_bg .cta .row {
+        flex-direction: column;
+        width: 100%;
+        margin: auto !important;
+    }
+
+    .check_dhir {
+    display: flex;
+    gap: 12px;
+    align-items: center !important;
+    cursor: pointer;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.check_dhir input:checked + .bx{
+    border-radius: 4px;
+background: var(--brand-black, #0F0D0B) !important;
+}
+
+
+    .sell-steps .row ,.sell-hero .row {
+        grid-template-columns: 1fr;
+        max-width: 327px;
+        margin: auto !important;
+    }
+
+
+
+
+
+}
+
+
+@media only screen and (min-device-width: 950px) and (max-device-width: 998px) {}
+
+
+@media only screen and (min-device-width: 1000px) and (max-device-width: 1199px) {}
+
+
+
+@media only screen and (min-device-width: 1200px) and (max-device-width: 1348px) {}
+
+@media only screen and (min-device-width: 1349px) and (max-device-width: 1439px) {}
+
+@media only screen and (min-device-width: 1440px) and (max-device-width: 1499px) {
+
+
+}
+
+@media only screen and (min-device-width: 1500px) and (max-device-width: 1699px) {}
+
+@media only screen and (min-device-width: 1700px) and (max-device-width: 1799px) {}
+
+@media only screen and (min-device-width: 1800px) and (max-device-width: 1919px) {}
+
+@media only screen and (min-device-width: 1920px) and (max-device-width: 1920px) {}

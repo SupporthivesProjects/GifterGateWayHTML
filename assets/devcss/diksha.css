@@ -1,0 +1,22 @@
+.pop p{
+    max-width: none !important;
+}
+
+.agree{
+    color: var(--brand-grey, #6B6D76) !important;
+font-family: Inter;
+font-size: 15px;
+font-style: normal;
+font-weight: 400;
+line-height: 140%; 
+text-decoration: none !important;
+}
+.agree a{
+    text-decoration: none !important;
+}
+
+@media screen and (max-width:800px){
+    .auth .frow1{
+        flex-direction: column !important;
+    }
+}

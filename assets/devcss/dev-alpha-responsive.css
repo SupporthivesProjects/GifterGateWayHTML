@@ -1,0 +1,20 @@
+
+@media (max-width: 860px) {
+    .article {
+        gap: 56px;
+    }
+    .nf-copy .row {
+        display: flex;
+        gap: 12px;
+        flex-direction: column;
+    }
+    .nf-copy .btn {
+        width: 327px;
+    }
+    .nf-hero {
+        min-height: 0;
+        padding: 120px 24px 40px;
+    }
+
+
+}

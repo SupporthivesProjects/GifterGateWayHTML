@@ -1,0 +1,69 @@
+/* SELL */
+
+.sell-hero .btn.white ,.sell-hero .btn.gd{
+    width: 100%;
+    max-width: fit-content;
+}
+
+.sell-steps .top .lead {
+    max-width: 434px !important;
+}
+
+.gift_card{
+    max-width: 213px !important;
+}
+
+.sell-form .gift_card{
+    max-width: 224px !important;
+}
+
+.new_low_bg{
+    padding-bottom: 0px !important;
+}
+
+.check_dhir input:checked + .bx{
+    border-radius: 4px;
+background: var(--brand-black, #0F0D0B) !important;
+border-color: var(--brand-black, #0F0D0B) !important;
+}
+
+/* SHOP */
+
+.filters{
+    z-index: 2;
+    overflow: visible !important;
+}
+
+
+/* Additional categories hidden by default */
+#categories .cats .chip.extra {
+  display: none;
+}
+
+/* Show additional categories on More click */
+#categories .cats.expanded .chip.extra {
+  display: inline-flex;
+}
+
+
+/* INDIVIDUAL */
+
+.gift_card_max{
+    width: 100% !important;
+    max-width: 448px !important;
+}
+
+
+#brand-qa .a {
+  height: 0;
+  overflow: hidden;
+  transition: height 0.35s ease;
+}
+
+#brand-qa .q.open .a {
+  height: auto;
+}
+
+#brand-qa .pm {
+  transition: transform 0.35s ease;
+}

@@ -1,0 +1,110 @@
+.w-background{
+    background: var(--Base-White, #FFF);
+}
+.mb-top-28{
+    margin-top:28px;
+}
+.br-24px{
+    border-radius: 24px !important;
+}
+.dashboard-h1{
+    color: var(--brand-black, #0F0D0B) !important;
+font-family: Inter;
+font-size: 64px;
+font-style: normal;
+font-weight: 400;
+line-height: 110%; 
+letter-spacing: -2.56px;
+}
+.ad-black{
+    color: var(--brand-black, #0F0D0B) !important;
+}
+.mb-0px{
+    margin-bottom: 0px !important;
+}
+
+@media screen and (max-width:800px){
+    .flex-rev-mb{
+        flex-direction: column-reverse !important;
+        gap: 24px !important;
+    }
+    .pb-32{
+        padding-bottom: 32px !important;
+    }
+    .account-mb{
+        padding: 32px 24px 40px 24px !important;
+        gap: 24px !important;
+    }
+    .shead-mb{
+        align-items: flex-start !important;
+        transition-delay: 0s !important;
+        flex-direction: column !important;
+        gap: 12px !important;
+        justify-content: flex-start !important;
+    }
+    .sell-info-mb{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        align-self: stretch;
+    }
+    .sell-mb-items{
+        border-radius: 16px;
+        border: 1px solid var(--line-on-light, rgba(15, 13, 11, 0.14));
+        background: var(--Base-White, #FFF);
+        display: flex;
+        padding: 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        align-self: stretch;
+    }
+    .s-info-l1{
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        align-items: center;
+    }
+    .sinfo-h1{
+        color: var(--brand-black, #0F0D0B);
+        margin: 0px;
+        font-family: Inter;
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 140%; /* 21px */
+    }
+    .s-info-l2{
+        display: flex;
+        align-items: flex-start;
+        align-content: flex-start;
+        gap: 12px 16px;
+        align-self: stretch;
+        flex-wrap: wrap;
+    }
+    .sl2-inner{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        flex: 1 0 0;
+    }
+    .info1{
+        color: var(--brand-grey, #6B6D76);
+        font-family: "IBM Plex Mono";
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        letter-spacing: 0.96px;
+    }
+    .info2{
+        color: var(--brand-black, #0F0D0B);
+        font-family: Inter;
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 140%; 
+    }
+}
