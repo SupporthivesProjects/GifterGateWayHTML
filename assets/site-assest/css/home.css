@@ -38,10 +38,6 @@
   margin: 0;
   padding: 0;
 }
-html,
-body {
-  height: 100%;
-}
 body {
   background: #e9e9e9;
   color: #1f1f1f;
@@ -2915,4 +2911,30 @@ html.ggpl-lock body {
   .chip .tfx .tear {
     display: none;
   }
+}
+
+
+
+
+
+
+
+/* Main sections */
+.who,
+.band.dark.walk,
+.band.dark.why {
+    min-height: 0;
+    overflow: visible;
+}
+
+@media screen and (min-width: 900px) {
+    html,
+    body,
+    main,
+    .main-container,
+    #smooth-wrapper,
+    #content {
+        overflow: visible !important;
+        overflow-x: clip !important;
+    }
 }
