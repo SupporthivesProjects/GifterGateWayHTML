@@ -2229,6 +2229,7 @@ img.rv.in {
   opacity: 1;
   scale: 1.12;
   filter: none;
+  max-width: none;
 }
 .wc .md img.rv.in,
 .why .rail .thumb img.rv.in {
