@@ -1,190 +1,136 @@
+/*
+  GifterGateway cookie banner and settings tray.
+  Banner HTML comes from header.php. Load AFTER main.js (it uses window.gg).
+*/
 (function () {
   'use strict';
 
-  var COOKIE_KEY = 'ggConsent';
+  var gg = window.gg;
+  var doc = document, body = doc.body;
+  var bannerEl = doc.querySelector('.gg-cookie');
+  if (!gg) return;
 
-  var banner = document.querySelector('.gg-cookie');
-  var tray = document.querySelector('.gg-tray');
+  var mode = body.getAttribute('data-cookie') || '';
+  var enabled = body.classList.contains('gg-page') ? mode !== 'off' : (mode === 'on' || mode === 'manual');
+  if (!enabled) { if (bannerEl) bannerEl.hidden = true; return; }
 
-  var consentMemory = null;
+  var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var armed = false;
 
-  if (!banner || !tray) return;
+  /* ---------- Settings tray (header.php has no HTML for it, so it is built here) ---------- */
+  var CATS = [
+    { key: 'necessary', title: 'Needed to run the site', body: 'Keeps you signed in and remembers your cart.', locked: true },
+    { key: 'analytics', title: 'Analytics', body: 'Shows us which pages people use most.' }
+  ];
+  var trayEl = doc.createElement('div');
+  trayEl.className = 'gg-tray';
+  trayEl.hidden = true;
+  trayEl.innerHTML =
+    '<div class="gg-tray__panel" role="dialog" aria-modal="true" aria-labelledby="gg-tray-title" tabindex="-1">' +
+      '<div class="gg-tray__copy">' +
+        '<div class="gg-tray__text"><p class="gg-tray__eyebrow">Cookie settings</p><h2 class="gg-tray__title" id="gg-tray-title">Choose what we keep.</h2><p class="gg-tray__lead">Change your mind any time from cookie settings in the footer.</p></div>' +
+        '<div class="gg-tray__btns"><button type="button" class="gg-btn" data-gg-cookie="save">Save my choices</button><button type="button" class="gg-btn gg-btn--secondary" data-gg-cookie="all">Accept all</button><button type="button" class="gg-btn gg-btn--secondary" data-gg-cookie="none">Reject all</button></div>' +
+      '</div>' +
+      '<div class="gg-tray__cats">' + CATS.map(function (c, i) {
+        var ctl = c.locked
+          ? '<span class="gg-toggle gg-toggle--locked" role="img" aria-label="Always on"></span><span class="gg-tray__state gg-on">Always on</span>'
+          : '<button type="button" class="gg-toggle" role="switch" aria-checked="false" data-cat="' + c.key + '" aria-labelledby="gg-cat-' + c.key + '"></button><span class="gg-tray__state" aria-hidden="true">Off</span>';
+        return '<div class="gg-tray__cat"><span class="gg-tray__n">0' + (i + 1) + '</span><div class="gg-tray__ct"><b id="gg-cat-' + c.key + '">' + c.title + '</b><span>' + c.body + '</span></div><div class="gg-tray__ctl">' + ctl + '</div></div>';
+      }).join('') + '</div>' +
+      '<button type="button" class="gg-tray__close" data-gg-cookie="close" aria-label="Close">' + gg.icons.close + '</button>' +
+    '</div>';
+  body.appendChild(trayEl);
+  gg.enhance(trayEl);
 
-  // Read saved consent
-  function readConsent() {
-    try {
-      var saved = JSON.parse(sessionStorage.getItem(COOKIE_KEY));
+  var trayLayer = { trap: trayEl, close: closeTray };
+  var lastFocus = null, bannerWasOpen = false;
 
-      return saved && typeof saved === 'object'
-        ? { analytics: !!saved.analytics }
-        : consentMemory;
-
-    } catch (e) {
-      return consentMemory;
-    }
+  function toggles() { return [].slice.call(trayEl.querySelectorAll('.gg-toggle[data-cat]')); }
+  function paintToggle(t) {
+    var s = t.nextElementSibling, on = t.getAttribute('aria-checked') === 'true';
+    if (s) { s.textContent = on ? 'On' : 'Off'; s.classList.toggle('gg-on', on); }
   }
+  function twoFrames(fn) { requestAnimationFrame(function () { requestAnimationFrame(fn); }); }
 
-  // Save consent
-  function writeConsent(value) {
-    consentMemory = {
-      analytics: !!value.analytics
-    };
-
-    try {
-      sessionStorage.setItem(
-        COOKIE_KEY,
-        JSON.stringify(consentMemory)
-      );
-    } catch (e) {}
-
-    window.dispatchEvent(new CustomEvent('gg:consent', {
-      detail: consentMemory
-    }));
-  }
-
-  // Check permission before using optional cookies
-  window.ggAllowed = function (category) {
-    if (category === 'necessary') {
-      return true;
-    }
-
-    var consent = readConsent();
-
-    return category === 'analytics' &&
-      !!(consent && consent.analytics);
-  };
-
-  // Show cookie banner
+  /* ---------- Banner ---------- */
   function showBanner() {
-    if (readConsent()) return;
-
-    banner.hidden = false;
-
-    requestAnimationFrame(function () {
-      requestAnimationFrame(function () {
-        banner.classList.add('gg-open');
-      });
-    });
+    if (!bannerEl || gg.consent()) return;
+    clearTimeout(bannerEl.__ggT);
+    bannerEl.hidden = false;
+    twoFrames(function () { bannerEl.classList.add('gg-open'); });
   }
-
-  // Hide cookie banner
   function hideBanner() {
-    banner.classList.remove('gg-open');
-
-    setTimeout(function () {
-      banner.hidden = true;
-    }, 600);
+    if (!bannerEl || bannerEl.hidden) return;
+    bannerEl.classList.remove('gg-open');
+    bannerEl.__ggT = setTimeout(function () { bannerEl.hidden = true; }, RM ? 0 : 600);
   }
 
-  // Open cookie settings
+  /* ---------- Tray ---------- */
   function openTray() {
-    var consent = readConsent() || {};
-
-    tray.querySelectorAll('.gg-toggle[data-cat]').forEach(function (toggle) {
-      var category = toggle.getAttribute('data-cat');
-
-      toggle.setAttribute(
-        'aria-checked',
-        consent[category] ? 'true' : 'false'
-      );
-
-      updateToggle(toggle);
+    if (!trayEl.hidden) return;
+    var c = gg.consent() || {};
+    toggles().forEach(function (t) {
+      t.setAttribute('aria-checked', c[t.getAttribute('data-cat')] ? 'true' : 'false');
+      paintToggle(t);
     });
-
-    banner.hidden = true;
-    tray.hidden = false;
-
-    requestAnimationFrame(function () {
-      requestAnimationFrame(function () {
-        tray.classList.add('gg-open');
-      });
-    });
+    lastFocus = doc.activeElement;
+    bannerWasOpen = !!(bannerEl && !bannerEl.hidden);
+    if (bannerWasOpen) hideBanner();
+    trayEl.hidden = false;
+    gg.layer.push(trayLayer);
+    twoFrames(function () { trayEl.classList.add('gg-open'); });
+    trayEl.querySelector('.gg-tray__panel').focus({ preventScroll: true });
   }
-
-  // Close cookie settings
   function closeTray() {
-    tray.classList.remove('gg-open');
-
-    setTimeout(function () {
-      tray.hidden = true;
-
-      if (!readConsent()) {
-        banner.hidden = false;
-        banner.classList.add('gg-open');
-      }
-    }, 300);
+    if (trayEl.hidden) return;
+    trayEl.classList.remove('gg-open');
+    gg.layer.pop(trayLayer);
+    setTimeout(function () { trayEl.hidden = true; }, RM ? 0 : 300);
+    if (bannerWasOpen) { bannerWasOpen = false; if (!gg.consent()) showBanner(); }
+    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+  function choose(value) {
+    gg.setConsent(value);
+    hideBanner();
+    closeTray();
   }
 
-  // Update toggle label
-  function updateToggle(toggle) {
-    var state = toggle.nextElementSibling;
-    var isOn = toggle.getAttribute('aria-checked') === 'true';
-
-    if (state) {
-      state.textContent = isOn ? 'On' : 'Off';
-      state.classList.toggle('gg-on', isOn);
-    }
-  }
-
-  // Toggle analytics
-  tray.querySelectorAll('.gg-toggle[data-cat]').forEach(function (toggle) {
-    toggle.addEventListener('click', function () {
-      var isOn = toggle.getAttribute('aria-checked') === 'true';
-
-      toggle.setAttribute('aria-checked', isOn ? 'false' : 'true');
-
-      updateToggle(toggle);
-    });
+  /* ---------- Events ---------- */
+  trayEl.addEventListener('click', function (e) { if (e.target === trayEl) closeTray(); });
+  trayEl.addEventListener('change', function (e) {
+    if (e.target.classList.contains('gg-toggle')) paintToggle(e.target);
   });
-
-  // Cookie buttons
-  document.addEventListener('click', function (e) {
-    var button = e.target.closest('[data-gg-cookie]');
-
-    if (!button) return;
-
-    var action = button.getAttribute('data-gg-cookie');
-
-    if (action === 'all') {
-      writeConsent({ analytics: true });
-      hideBanner();
-      closeTray();
-    }
-
-    else if (action === 'none') {
-      writeConsent({ analytics: false });
-      hideBanner();
-      closeTray();
-    }
-
-    else if (action === 'manage') {
-      openTray();
-    }
-
-    else if (action === 'close') {
-      closeTray();
-    }
-
-    else if (action === 'save') {
-      var analyticsToggle = tray.querySelector(
-        '.gg-toggle[data-cat="analytics"]'
-      );
-
-      var analytics = analyticsToggle &&
-        analyticsToggle.getAttribute('aria-checked') === 'true';
-
-      writeConsent({ analytics: analytics });
-
-      hideBanner();
-      closeTray();
+  doc.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-gg-cookie]');
+    if (!b) return;
+    e.preventDefault();
+    var a = b.getAttribute('data-gg-cookie');
+    if (a === 'all') choose({ analytics: true });
+    else if (a === 'none') choose({ analytics: false });
+    else if (a === 'manage') openTray();
+    else if (a === 'close') closeTray();
+    else if (a === 'save') {
+      var next = { analytics: false };
+      toggles().forEach(function (t) { next[t.getAttribute('data-cat')] = t.getAttribute('aria-checked') === 'true'; });
+      choose(next);
     }
   });
 
-  // Show banner if visitor has not chosen
-  if (!readConsent()) {
-    window.addEventListener('load', function () {
-      setTimeout(showBanner, 1200);
-    });
+  /* ---------- Start ---------- */
+  function arm(delay) {
+    if (armed) return;
+    armed = true;
+    if (gg.consent()) return;
+    setTimeout(showBanner, delay != null ? delay : (RM ? 300 : 1200));
   }
 
+  if (bannerEl) bannerEl.hidden = true;
+  gg.cookie = { arm: arm, open: openTray, banner: showBanner };
+  gg.register('cookie-settings', openTray);
+  gg.register('cookie-banner', showBanner);
+
+  if (mode !== 'manual') {
+    if (doc.readyState === 'complete') arm();
+    else window.addEventListener('load', function () { arm(); });
+  }
 })();
