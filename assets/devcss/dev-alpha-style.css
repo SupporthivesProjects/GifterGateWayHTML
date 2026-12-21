@@ -1,0 +1,18 @@
+.gg-nav__link > span[aria-hidden="true"] {
+  display: inline-flex;
+  white-space: nowrap;
+}
+:where(.gg-page) img, :where(.gg-page) svg, :where(.gg-page) canvas, :where(.gg-page) video {
+    display: block;
+    max-width: 100%;
+}
+.gg-menu-btn.gg-menu-open .gg-x {
+    display: block;
+}
+.gg-menu-btn.gg-menu-open .gg-burger {
+    display: none;
+}
+
+.gg-menu__row.active .gg-l {
+    color: var(--gg-orange);
+}

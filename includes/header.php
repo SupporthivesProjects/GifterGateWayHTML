@@ -19,10 +19,10 @@
   </head>
 
   <body class="gg-page gg-white" data-page="terms" data-auth="any">
-    <header data-gg="nav" class="gg-nav">
+    <header data-gg="navd" class="gg-nav">
       <div class="gg-nav__pill">
         <div class="gg-nav__row">
-          <a class="gg-nav__mark" href="index.html" aria-label="GifterGateway home">
+          <a class="gg-nav__mark" href="index.php" aria-label="GifterGateway home">
             <svg class="gg-logo__svg" aria-hidden="true" focusable="false" viewBox="0 0 326 64" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M55.7498 46.84C52.5275 51.9957 47.7145 55.9625 42.0383 58.141C36.3621 60.3194 30.131 60.5911 24.2867 58.915C18.4424 57.2388 13.3025 53.706 9.64366 48.8503C5.98481 43.9946 4.00586 38.0799 4.00586 32C4.00586 25.9201 5.98481 20.0054 9.64366 15.1497C13.3025 10.294 18.4424 6.76116 24.2867 5.08504C30.131 3.40891 36.3621 3.6806 42.0383 5.85903C47.7145 8.03746 52.5275 12.0043 55.7498 17.16" stroke-width="7" stroke-linecap="round" stroke="currentColor"></path>
               <path d="M60.5 28.5H37.5C35.567 28.5 34 30.067 34 32C34 33.933 35.567 35.5 37.5 35.5H60.5C62.433 35.5 64 33.933 64 32C64 30.067 62.433 28.5 60.5 28.5Z" fill="#FF6A3D"></path>
@@ -42,7 +42,7 @@
             </svg>
           </a>
           <nav class="gg-nav__links" aria-label="Main">
-            <a class="gg-nav__link" href="storce.html" aria-label="Gift cards">
+            <a class="gg-nav__link" href="storce.php" aria-label="Gift cards">
               <span aria-hidden="true">
                 <span class="gg-odo" style="--i:0">
                   <i>G</i>
@@ -148,7 +148,7 @@
                 </span>
               </span>
             </a>
-            <a class="gg-nav__link" href="sell.html" aria-label="Sell a card">
+            <a class="gg-nav__link" href="sell.php" aria-label="Sell a card">
               <span aria-hidden="true">
                 <span class="gg-odo" style="--i:0">
                   <i>S</i>
@@ -257,7 +257,7 @@
                 </span>
               </span>
             </a>
-            <a class="gg-nav__link" href="our-story.html" aria-label="Our story">
+            <a class="gg-nav__link" href="our-story.php" aria-label="Our story">
               <span aria-hidden="true">
                 <span class="gg-odo" style="--i:0">
                   <i>O</i>
@@ -352,7 +352,7 @@
                 </span>
               </span>
             </a>
-            <a class="gg-nav__link" href="contact.html" aria-label="Contact">
+            <a class="gg-nav__link" href="contact.php" aria-label="Contact">
               <span aria-hidden="true">
                 <span class="gg-odo" style="--i:0">
                   <i>C</i>
@@ -433,7 +433,7 @@
                 </span>
               </span>
             </a>
-            <a class="gg-nav__link" href="faq.html" aria-label="FAQ">
+            <a class="gg-nav__link" href="faq.php" aria-label="FAQ">
               <span aria-hidden="true">
                 <span class="gg-odo" style="--i:0">
                   <i>F</i>
@@ -472,7 +472,7 @@
             </a>
           </nav>
           <div class="gg-nav__m">
-            <a class="gg-chip gg-chip--dark" href="cart.html" data-gg="cart-count" aria-label="Cart, 2">2</a>
+            <a class="gg-chip gg-chip--dark" href="cart.php" data-gg="cart-count" aria-label="Cart, 2">2</a>
             <button type="button" class="gg-menu-btn" aria-expanded="false" aria-controls="gg-menu">
               <span class="gg-menu-btn__t">Menu</span>
               <svg class="gg-burger" viewBox="0 0 16 16" fill="none" aria-hidden="true">
@@ -497,7 +497,7 @@
             </svg>
           </button>
           <ul class="gg-cy__list" role="listbox" tabindex="-1" aria-label="Currency">
-            <li class="gg-cy__opt" role="option" id="gg-cy-" data-code="GBP" aria-selected="true">
+            <li class="gg-cy__opt" role="option" id="gg-cy-" data-code="GBP" aria-selected="false">
               <span>GBP</span>
               <span>Pound sterling</span>
             </li>
@@ -505,34 +505,46 @@
               <span>USD</span>
               <span>US dollar</span>
             </li>
-            <li class="gg-cy__opt" role="option" id="gg-cy-" data-code="EUR" aria-selected="false">
+            <li class="gg-cy__opt gg-act" role="option" id="gg-cy-" data-code="EUR" aria-selected="true">
+              <span>EUR</span>
+              <span>Euro</span>
+            </li>
+            <li class="gg-cy__opt" role="option" id="gg-cy-1" data-code="GBP" aria-selected="false">
+              <span>GBP</span>
+              <span>Pound sterling</span>
+            </li>
+            <li class="gg-cy__opt" role="option" id="gg-cy-2" data-code="USD" aria-selected="false">
+              <span>USD</span>
+              <span>US dollar</span>
+            </li>
+            <li class="gg-cy__opt" role="option" id="gg-cy-3" data-code="EUR" aria-selected="false">
               <span>EUR</span>
               <span>Euro</span>
             </li>
           </ul>
         </div>
-        <a class="gg-chip" data-gg="account-chip" href="login.html">Log in</a>
-        <a class="gg-chip gg-chip--dark" href="cart.html" data-gg="cart-count" aria-label="Cart, 2">2</a>
+        <a class="gg-chip" data-gg="account-chip" href="login.php">Log in</a>
+        <a class="gg-chip gg-chip--dark" href="cart.php" data-gg="cart-count" aria-label="Cart, 2">2</a>
       </div>
       <div class="gg-menu" id="gg-menu" role="dialog" aria-modal="true" aria-label="Menu" tabindex="-1">
         <div class="gg-menu__rows">
-          <a class="gg-menu__row" href="store.html">
+          <a class="gg-menu__row active" href="store.php">
             <span class="gg-n">01</span>
             <span class="gg-l">Gift cards</span>
           </a>
-          <a class="gg-menu__row" href="sell.html">
+          <a class="gg-menu__row" href="sell.php">
             <span class="gg-n">02</span>
             <span class="gg-l">Sell a card</span>
           </a>
-          <a class="gg-menu__row" href="our-story.html">
+          <a class="gg-menu__row" href="our-story.php">
             <span class="gg-n">03</span>
             <span class="gg-l">Our story</span>
           </a>
-          <a class="gg-menu__row" href="contact.html">
+          <a class="gg-menu__row" href="contact.php">
             <span class="gg-n">04</span>
             <span class="gg-l">Contact</span>
           </a>
-          <a class="gg-menu__row" href="faq.html">
+          <a class="gg-menu__row" href="faq.php">
             <span class="gg-n">05</span>
             <span class="gg-l">FAQ</span>
           </a>
@@ -546,7 +558,7 @@
           </div>
         </div>
         <div class="gg-menu__acts">
-          <a class="gg-btn gg-btn--secondary gg-btn--kit" data-gg="menu-account" href="login.html">
+          <a class="gg-btn gg-btn--secondary gg-btn--kit" data-gg="menu-account" href="login.php">
             <span class="gg-btn__fx" aria-hidden="true">
               <span class="gg-btn__stub"></span>
               <span class="gg-btn__tear"></span>
@@ -561,7 +573,7 @@
               </svg>
             </span>
           </a>
-          <a class="gg-btn gg-btn--kit" href="sell.html">
+          <a class="gg-btn gg-btn--kit" href="sell.php">
             <span class="gg-btn__fx" aria-hidden="true">
               <span class="gg-btn__stub"></span>
               <span class="gg-btn__tear"></span>
@@ -579,7 +591,7 @@
         </div>
       </div>
     </header>
-   <div class="gg-cookie" role="region" aria-label="Cookies" hidden="">
+   <!-- <div class="gg-cookie" role="region" aria-label="Cookies">
       <div class="gg-cookie__in">
         <div class="gg-cookie__copy">
           <p class="gg-cookie__h">Cookies</p>
@@ -619,7 +631,7 @@
         </div>
         <button type="button" class="gg-cookie__manage" data-gg-cookie="manage">Manage settings</button>
       </div>
-    </div>
+    </div> -->
     <main id="main">
 
        
