@@ -1,49 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
-
-/* ------------font family ---------- */
-
-
-
-/* --------- External Library CSS --------- */
-
-@import url("../../uiframe/css/bootstrap.min.css");
-@import url("../../uiframe/css/animate.min.css");
-@import url("../../uiframe/css/font-awesome.min.css");
-@import url("../../uiframe/css/aos.css");
-
-
-/* --------- External Slider CSS --------- */
-
-@import url("./owl.carousel.min.css");
-@import url("./owl.theme.default.css");
-@import url("./swiper-bundle.min.css");
-@import url("../../uiframe/css/slick.css");
-@import url("../../uiframe/css/slick-theme.css");
-
-/* --------- pages CSS --------- */
-/* @import url("../site-assest/css/home.css"); */
-@import url("../site-assest/css/site.css");
-@import url("../site-assest/css/fonts.css");
-@import url("../site-assest/css/pages.css");
-
-/* --------- Developer CSS --------- */
-
-@import url("./dhiraj.css");
-@import url("./dhirajresponsive.css");
-@import url("./tstyle.css");
-@import url("./sakch.css");
-@import url("./sakdam.css");
-@import url("./rstyle.css");
-@import url("./diksha.css");
-@import url("./dev-alpha-style.css");
-@import url("./dev-alpha-responsive.css");
-
-
-
-
-
- 
 @font-face{font-family:"Inter Tight";
   src:url(../fonts/intertight-300.woff2) format("woff2");
   font-weight:300;
@@ -100,6 +56,40 @@
   font-weight: 500;
   font-display: block;
 }
+
+/* --------- External Library CSS --------- */
+
+@import url("../../uiframe/css/bootstrap.min.css");
+@import url("../../uiframe/css/animate.min.css");
+@import url("../../uiframe/css/font-awesome.min.css");
+@import url("../../uiframe/css/aos.css");
+
+
+/* --------- External Slider CSS --------- */
+
+@import url("./owl.carousel.min.css");
+@import url("./owl.theme.default.css");
+@import url("./swiper-bundle.min.css");
+@import url("../../uiframe/css/slick.css");
+@import url("../../uiframe/css/slick-theme.css");
+
+/* --------- pages CSS --------- */
+/* @import url("../site-assest/css/home.css"); */
+@import url("../site-assest/css/site.css");
+@import url("../site-assest/css/fonts.css");
+@import url("../site-assest/css/pages.css");
+
+/* --------- Developer CSS --------- */
+
+@import url("./dhiraj.css");
+@import url("./dhirajresponsive.css");
+@import url("./tstyle.css");
+@import url("./sakch.css");
+@import url("./sakdam.css");
+@import url("./rstyle.css");
+@import url("./diksha.css");
+@import url("./dev-alpha-style.css");
+@import url("./dev-alpha-responsive.css");
 
 
 
