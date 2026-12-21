@@ -202,8 +202,8 @@
         <script src="./uiframe/js/home-js.js"></script>
         <script src="assets/site-assest/js/brands.js"></script>
         <script src="assets/site-assest/js/catalogue.js"></script>
-        <!-- <script src="assets/site-assest/js/home-top.js"></script>   
-        <script src="assets/site-assest/js/home.js"></script>    -->
+        <script src="assets/site-assest/js/home-top.js"></script>   
+        <script src="assets/site-assest/js/home.js"></script>   
         <script src="assets/site-assest/js/site.js"></script>
         <script src="assets/site-assest/js/header.js"></script>
         <script src="assets/site-assest/js/cookies.js"></script>   
