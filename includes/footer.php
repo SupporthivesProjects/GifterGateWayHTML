@@ -204,11 +204,13 @@
         <script src="assets/site-assest/js/catalogue.js"></script>
         <script src="assets/site-assest/js/home-top.js"></script>   
         <script src="assets/site-assest/js/home.js"></script>   
-        <script src="assets/site-assest/js/site.js"></script> 
-        <!-- <script src="assets/site-assest/js/store.js"></script>    -->
-        <!-- <script src="assets/site-assest/js/faq.js"></script>    -->
+        <script src="assets/site-assest/js/site.js"></script>
+        <script src="assets/site-assest/js/header.js"></script>
+        <script src="assets/site-assest/js/cookies.js"></script>   
+        <!-- <script src="assets/site-assest/js/store.js"></script>   
+        <script src="assets/site-assest/js/faq.js"></script>   
         <script src="assets/site-assest/js/our-story.js"></script>   
-        <!-- <script src="assets/site-assest/js/gift-cart.js"></script>    -->
+        <script src="assets/site-assest/js/gift-cart.js"></script>    -->
 
 
         <script>
@@ -246,12 +248,51 @@
         </script>  
         <script>
             $(document).ready(function () {
-            $("#menuBtn").click(function () {
-                $(this).toggleClass("is-active");
-                $("#nav").toggleClass("header-is-active");
-                $("#header-top").toggleClass("header-active");
+                $("#menuBtn").click(function () {
+                    $(this).toggleClass("is-active");
+                    $("#nav").toggleClass("header-is-active");
+                    $("#header-top").toggleClass("header-active");
+                });
             });
-        });
+        </script>
+        <script>
+            // currency code toggle
+            function toggleClass(element, className) {
+                element.classList.toggle(className);
+            }
+            const box = document.querySelector(".gg-cy");
+            const btn = document.querySelector(".gg-cy__btn");
+            btn.addEventListener("click", function (e) {
+                e.stopPropagation();
+                toggleClass(box, "gg-open");
+            });
+            document.addEventListener("click", function (e) {
+                if (!box.contains(e.target) && !btn.contains(e.target)) {
+                    box.classList.remove("gg-open");
+                }
+            });
+            // ---mobile navabr-toggle
+            
+            function toggleClassMenu(element, className) {
+                element.classList.toggle(className);
+            }
+
+            const togleBtn = document.querySelector(".gg-menu-btn");
+            const menuOpen = document.querySelector("#gg-menu");
+            const menuCloseTogle = document.querySelector(".gg-menu-btn__t");
+
+            togleBtn.addEventListener("click", function (e) {
+                e.stopPropagation();
+
+                toggleClassMenu(menuOpen, "gg-open");
+                toggleClassMenu(togleBtn, "gg-menu-open");
+
+                menuCloseTogle.innerHTML = menuOpen.classList.contains("gg-open")
+                    ? "Close"
+                    : "Menu";
+            });
+
+
         </script>
         <script>
             window.addEventListener('scroll', function() {

@@ -10,9 +10,9 @@
     </div>
   </section>
 
-  <section class="auth-body gg-white">
+  <section class="auth-body auth-body1 gg-white">
     <div class="auth-panel gg-paper">
-      <form class="auth-form" id="signup-form" novalidate>
+      <form class="auth-form auth-form1" id="signup-form" novalidate>
         <div class="gg-field"><input type="text" name="name" id="signup-name" placeholder="Full name" autocomplete="name" required></div>
         <div class="gg-field"><input type="email" name="email" id="signup-email" placeholder="Email" autocomplete="email" required></div>
         <div class="auth-pair">

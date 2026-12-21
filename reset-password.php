@@ -2,8 +2,8 @@
 
   <section class="auth-band gg-dark" aria-labelledby="reset-title">
     <picture class="auth-band__media">
-      <source media="(max-width: 760px)" srcset="assets/img/reset-band-m.jpg">
-      <img class="gg-ldimg" src="assets/img/reset-band.jpg" alt="" width="1920" height="600" decoding="async">
+      <source media="(max-width: 760px)" srcset="assets/site-assest/img/reset-band-m.jpg">
+      <img class="gg-ldimg" src="assets/site-assest/img/reset-band-m.jpg" alt="" width="1920" height="600" decoding="async">
     </picture>
     <div class="auth-band__copy">
       <h1 class="gg-h1" id="reset-title" data-reveal>Choose a new password.</h1>

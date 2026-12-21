@@ -1,9 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 
-/* ------------font family ---------- */
-
-
 
 /* --------- External Library CSS --------- */
 
@@ -22,7 +19,7 @@
 @import url("../../uiframe/css/slick-theme.css");
 
 /* --------- pages CSS --------- */
-@import url("../site-assest/css/home.css");
+/* @import url("../site-assest/css/home.css"); */
 @import url("../site-assest/css/site.css");
 @import url("../site-assest/css/fonts.css");
 @import url("../site-assest/css/pages.css");

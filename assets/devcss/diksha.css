@@ -1,0 +1,13 @@
+.auth-form1{
+    gap:24px !important
+}
+
+@media (max-width: 760px) {
+    .auth-form1 {
+        gap: 16px !important;
+    }
+
+        .auth-body1 {
+        padding: 24px var(--gg-gut) 48px !important;
+    }
+}
