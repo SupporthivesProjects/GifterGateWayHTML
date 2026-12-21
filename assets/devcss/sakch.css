@@ -1,0 +1,13 @@
+.cart-box{
+    padding-bottom: 80px !important;
+}
+
+
+@media screen and (max-width:800px){
+    .mb-0{
+        height: fit-content !important;
+    }
+    .cart-box {
+    padding-bottom: 32px !important;
+}
+}
