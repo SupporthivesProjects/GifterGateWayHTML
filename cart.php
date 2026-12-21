@@ -11,7 +11,7 @@
       </p>
     </div>
   </section>
-  <section class="gg-white cart-items" aria-label="Gift cards in your cart">
+  <section class="gg-white cart-items cart-box" aria-label="Gift cards in your cart">
     <div class="gg-wrap">
       <div class="cart-table" role="table" aria-label="Your cart">
         <div class="cart-cols cart-th" role="row">
@@ -129,7 +129,7 @@
           </div>
           <div class="cart-item__to">
             <span class="lbl">Who it is for</span>
-            <span class="who">Maya Collins · maya@example.com</span>
+            <span class="who mb-0">Maya Collins · maya@example.com</span>
             <span>"For all the lifts to the station. Treat yourself."</span>
           </div>
           <div class="cart-item__price">
@@ -175,7 +175,7 @@
           </div>
           <div class="cart-item__to">
             <span class="lbl">Who it is for</span>
-            <span class="who">You · john@example.com</span>
+            <span class="who mb-0">You · john@example.com</span>
           </div>
           <div class="cart-item__price">
             <div class="cart-item__pay">
