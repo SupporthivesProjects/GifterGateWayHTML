@@ -1,0 +1,57 @@
+@media only screen and (max-device-width: 600px) {
+
+    
+:root {
+
+            --gg-gut: 24px;
+        --gg-sec: 40px;
+        --gg-nav-clear: 100px;
+        --gg-fs-display: 40px;
+        --gg-lh-display: 1.28;
+        --gg-fs-h1: 40px;
+        --gg-fs-counter: 48px;
+        --gg-fs-h2: 32px;
+    
+}
+img.gg-ldimg.gg-on, .gg-ldimg.gg-on{
+    transform:none !important;
+}
+
+
+
+.gc_small{
+    width: 112px;
+height: 151px;
+}
+
+
+
+
+
+
+
+
+
+
+}
+
+@media only screen and (min-device-width: 950px) and (max-device-width: 998px) {}
+
+
+@media only screen and (min-device-width: 1000px) and (max-device-width: 1199px) {}
+
+
+
+@media only screen and (min-device-width: 1200px) and (max-device-width: 1348px) {}
+
+@media only screen and (min-device-width: 1349px) and (max-device-width: 1439px) {}
+
+@media only screen and (min-device-width: 1440px) and (max-device-width: 1499px) {}
+
+@media only screen and (min-device-width: 1500px) and (max-device-width: 1699px) {}
+
+@media only screen and (min-device-width: 1700px) and (max-device-width: 1799px) {}
+
+@media only screen and (min-device-width: 1800px) and (max-device-width: 1919px) {}
+
+@media only screen and (min-device-width: 1920px) and (max-device-width: 1920px) {}
