@@ -1,5 +1,12 @@
 <?php include 'includes/header.php'; ?>
 
+<style>
+  html, body {
+    height: auto !important;
+}
+</style>
+
+
   <section class="ct-hero gg-white" aria-labelledby="ct-title">
     <div class="ct-copy">
       <div class="ct-stack">
@@ -14,7 +21,7 @@
       </div>
     </div>
     <div class="ct-media">
-      <img class="gg-ldimg" src="assets/img/contact-desk.jpg" width="1200" height="1000" alt="A woman writing a note at a desk by a sunlit window" decoding="async">
+      <img class="gg-ldimg" src="./assets/site-assest/img/contact-desk.jpg" width="1200" height="1000" alt="A woman writing a note at a desk by a sunlit window" decoding="async">
     </div>
   </section>
 
@@ -47,5 +54,6 @@
       </div>
     </form>
   </section>
+
 
 <?php include 'includes/footer.php'; ?>
