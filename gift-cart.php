@@ -357,3 +357,58 @@
 </script>
 
 
+<script>
+  (function () {
+  const rail = document.querySelector('#related');
+  if (!rail) return;
+
+  const dotsWrap = rail.nextElementSibling;
+  if (!dotsWrap || !dotsWrap.classList.contains('gg-dots')) return;
+
+  const tiles = [...rail.querySelectorAll('.gg-tile')];
+  const dots = [...dotsWrap.querySelectorAll('button')];
+
+  if (!tiles.length || !dots.length) return;
+
+  const mobile = window.matchMedia('(max-width: 767px)');
+
+  function updateDots() {
+    if (!mobile.matches) return;
+
+    const railLeft = rail.getBoundingClientRect().left;
+    let active = 0;
+    let closest = Infinity;
+
+    tiles.forEach((tile, i) => {
+      const distance = Math.abs(
+        tile.getBoundingClientRect().left - railLeft
+      );
+
+      if (distance < closest) {
+        closest = distance;
+        active = i;
+      }
+    });
+
+    dots.forEach((dot, i) => {
+      dot.setAttribute('aria-current', i === active ? 'true' : 'false');
+    });
+  }
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => {
+      if (!mobile.matches) return;
+
+      rail.scrollTo({
+        left: tiles[i].offsetLeft - tiles[0].offsetLeft,
+        behavior: 'smooth'
+      });
+    });
+  });
+
+  rail.addEventListener('scroll', updateDots, { passive: true });
+  window.addEventListener('resize', updateDots);
+
+  updateDots();
+})();
+</script>
