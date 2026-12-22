@@ -1,8 +1,15 @@
 <?php include 'includes/header.php'; ?>
 
+<style>
+  html, body {
+    height: auto !important;
+}
+</style>
+
+
   <section class="acct-band" aria-labelledby="acct-title">
     <div class="acct-band__media">
-      <img class="gg-ldimg gg-on gg-plx" src="assets/img/account-band.jpg" alt="" width="2400" height="500" decoding="async" style="transform: translate3d(0px, -12.6px, 0px) scale(1.125);">
+      <img class="gg-ldimg gg-on gg-plx" src="./assets/site-assest/img/account-band.jpg" alt="" width="2400" height="500" decoding="async" style="transform: translate3d(0px, -12.6px, 0px) scale(1.125);">
     </div>
     <div class="acct-band__stack">
       <p class="acct-band__meta">
