@@ -1,0 +1,35 @@
+
+:root {
+    --o-gut: max(40px, calc((100vw - var(--gg-content)) / 2));
+    --o-ov: 64px;
+          
+    
+}
+
+
+
+.o-statement {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gc-preview__card{
+    border-radius: 10px;
+
+box-shadow: 0 43.478px 76.087px 0 rgba(0, 0, 0, 0.55);
+}
+
+.gc_small{
+    border-radius: 8px;
+
+box-shadow: 0 8.35px 20.87px 0 rgba(0, 0, 0, 0.16);
+}
+
+.gc-prices tbody tr.on {
+    background: #FFF;
+}
+
+.gc-preview{
+    top: 0 !important;
+}
