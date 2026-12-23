@@ -206,11 +206,11 @@
         <script src="assets/site-assest/js/home.js"></script>   
         <script src="assets/site-assest/js/site.js"></script>
         <script src="assets/site-assest/js/header.js"></script>
-        <script src="assets/site-assest/js/cookies.js"></script>   
+        <script src="assets/site-assest/js/cookies.js"></script>
+            <script src="assets/site-assest/js/our-story.js"></script>   
+        <script src="assets/site-assest/js/gift-cart.js"></script>    
         <!-- <script src="assets/site-assest/js/store.js"></script>   
-        <script src="assets/site-assest/js/faq.js"></script>   
-        <script src="assets/site-assest/js/our-story.js"></script>   
-        <script src="assets/site-assest/js/gift-cart.js"></script>    -->
+        <script src="assets/site-assest/js/faq.js"></script>      -->
 
 
         <script>
